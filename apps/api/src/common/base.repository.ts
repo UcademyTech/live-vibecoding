@@ -1,9 +1,9 @@
-import { FilterQuery, Model, SortOrder, UpdateQuery } from 'mongoose';
+import { Model, QueryFilter, SortOrder, UpdateQuery } from 'mongoose';
 
 export abstract class BaseRepository<TEntity> {
   protected constructor(protected readonly model: Model<TEntity>) {}
 
-  findAll(filter: FilterQuery<TEntity> = {}, sort: Record<string, SortOrder> = {}): Promise<TEntity[]> {
+  findAll(filter: QueryFilter<TEntity> = {}, sort: Record<string, SortOrder> = {}): Promise<TEntity[]> {
     return this.model.find(filter).sort(sort).lean<TEntity[]>().exec();
   }
 

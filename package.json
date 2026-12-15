@@ -4,7 +4,7 @@
   "private": true,
   "description": "Repo base de la sesión de live vibecoding de Ucademy",
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19.0"
   },
   "workspaces": [
     "libs/*",
@@ -33,9 +33,6 @@
   "overrides": {
     "vitest": {
       "tinypool": "^2.1.2"
-    },
-    "mongoose": {
-      "mongodb": "^6.22.0"
     }
   }
 }
