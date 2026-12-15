@@ -4,7 +4,7 @@ Repo base de la sesión técnica de Ucademy. Es una plataforma mínima en la que
 
 ## Requisitos
 
-- Node 20 o superior y npm 10 o superior.
+- Node 20.19 o superior y npm 10 o superior.
 - Nada más: la base de datos es un Mongo en memoria que se descarga con `npm install`. No hace falta Docker.
 
 ## Instalación y arranque
